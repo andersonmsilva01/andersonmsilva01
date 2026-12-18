@@ -38,9 +38,3 @@
   <img height="165" src="https://streak-stats.demolab.com?user=andersonmsilva01&locale=pt_BR&hide_border=true&disable_animations=true" alt="Sequência de contribuições" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andersonmsilva01/andersonmsilva01/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/andersonmsilva01/andersonmsilva01/output/github-contribution-grid-snake.svg" alt="Gráfico de contribuições" />
-  </picture>
-</p>
