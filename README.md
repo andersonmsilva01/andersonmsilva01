@@ -34,7 +34,13 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andersonmsilva01&show_icons=true&count_private=true&locale=pt-br&hide_border=true&disable_animations=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://streak-stats.demolab.com?user=andersonmsilva01&locale=pt_BR&hide_border=true&disable_animations=true" alt="Sequência de contribuições" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=andersonmsilva01&amp;show_icons=true&amp;count_private=true&amp;locale=pt-br&amp;hide_border=true&amp;disable_animations=true&amp;hide_rank=true&amp;hide=stars,issues&amp;show=prs_merged&amp;custom_title=Estat%C3%ADsticas%20no%20GitHub&amp;border_radius=10&amp;card_width=360&amp;bg_color=161b22&amp;title_color=58a6ff&amp;icon_color=58a6ff&amp;text_color=c9d1d9" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=andersonmsilva01&amp;show_icons=true&amp;count_private=true&amp;locale=pt-br&amp;hide_border=true&amp;disable_animations=true&amp;hide_rank=true&amp;hide=stars,issues&amp;show=prs_merged&amp;custom_title=Estat%C3%ADsticas%20no%20GitHub&amp;border_radius=10&amp;card_width=360&amp;bg_color=f6f8fa&amp;title_color=0969da&amp;icon_color=0969da&amp;text_color=1f2328" alt="Estatísticas no GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=andersonmsilva01&amp;locale=pt_BR&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=10&amp;background=161B22&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakNum=58A6FF&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;stroke=30363D" />
+    <img height="165" src="https://streak-stats.demolab.com?user=andersonmsilva01&amp;locale=pt_BR&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=10&amp;background=F6F8FA&amp;ring=0969DA&amp;fire=0969DA&amp;currStreakNum=0969DA&amp;currStreakLabel=0969DA&amp;sideNums=1F2328&amp;sideLabels=1F2328&amp;dates=656D76&amp;stroke=D0D7DE" alt="Sequência de contribuições" />
+  </picture>
 </p>
 
